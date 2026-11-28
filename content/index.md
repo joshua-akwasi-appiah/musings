@@ -61,14 +61,8 @@ comments: false
     <strong>Ideas &amp; Observations</strong>
     <small>People, work, culture, technology and society.</small>
   </a>
-  <a class="garden-path" href="./experiments">
-    <span class="garden-path-index">04</span>
-    <svg class="garden-path-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M24 10a10 10 0 1 0 2 10M24 5v5h-5M8 22v5h5"/><circle cx="16" cy="16" r="2"/></svg>
-    <strong>Experiments</strong>
-    <small>Things I am trying, what happened and what I learned.</small>
-  </a>
   <a class="garden-path" href="./people-and-public-engagement">
-    <span class="garden-path-index">05</span>
+    <span class="garden-path-index">04</span>
     <svg class="garden-path-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 7h15v10H11l-4 4v-4H5zM14 19h13v8H18l-3 3v-3h-1z"/></svg>
     <strong>People &amp; Public Engagement</strong>
     <small>Mentoring, communication and public engagement.</small>
