@@ -10,9 +10,9 @@ Yes, a fish. Please stay with me. 😄
 
 A pike is a predatory fish that feeds on smaller fish. The story goes back to an experiment associated with German zoologist Karl Möbius in the 1870s.
 
-A pike was placed in a tank, with smaller fish kept on the other side of a clear glass partition. The idea was to observe what would happen when the pike could see its prey but could not reach it.
+A pike was placed in a tank, with minnows, a type of small fish, kept on the other side of a clear glass partition. The idea was to observe what would happen when the pike could see its prey but could not reach it.
 
-The pike spotted the smaller fish and tried to get to them. But each time it lunged forward, it hit the glass.
+The pike could see the minnows, but not the glass between them. It lunged towards them, only to strike the partition and be thrown back.
 
 It tried again.
 
@@ -20,9 +20,11 @@ And again.
 
 And again.
 
-Each time, it could not get past the partition. Eventually, it stopped trying.
+Each time, it met the same invisible barrier. According to the account, it kept making these attempts at intervals for about a month before it finally stopped trying.
 
-According to an early account of the experiment, even after the glass partition was removed, the pike made no further attempt to catch the smaller fish.
+It was as though the pike had learned that the minnows were somehow protected, and that trying to reach them was both painful and pointless.
+
+Even after the glass partition was removed, the account says, the pike made no further attempt to catch the minnows.
 
 Now, I don’t know what the pike was thinking. Why would a hungry fish stop trying to reach food it could see right in front of it?
 
@@ -38,7 +40,7 @@ But somewhere in the back of our minds, a voice says:
 
 For me, writing has been one of those things.
 
-I am almost embarrassed to mention the number of times I have promised myself that I would make writing a habit, only to give it up after two days, sometimes two weeks at most. 😢
+I am almost embarrassed to mention the number of times I have promised myself that I would make writing a habit, only to give it up after two days, sometimes two weeks at most. 🥲
 
 In my defence, life happens. A demanding job, responsibilities, family, friends. Before I know it, the promise I made to myself has slipped down the list.
 
@@ -90,4 +92,3 @@ See you in the comments.
 
 Cheers.
 
-*Source: [An early account of Möbius’ pike experiment](https://academic.oup.com/ije/article/45/1/13/2363943).*
