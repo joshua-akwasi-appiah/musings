@@ -27,15 +27,15 @@ comments: false
 
   <div class="recent-notes-list">
     <!-- Publishing checklist: add each new public note here first, keeping the newest note at the top. -->
+    <a class="recent-note-card" href="./ideas-and-observations/i-might-stop-again-the-pike-syndrome">
+      <span>Ideas &amp; Observations</span>
+      <strong>I Might Stop Again. So What? The Pike Syndrome</strong>
+      <p>A reflection on past setbacks, invisible barriers and finding the courage to start again.</p>
+    </a>
     <a class="recent-note-card" href="./ideas-and-observations/fun-had-to-be-earned">
       <span>Ideas &amp; Observations</span>
       <strong>Fun Had to Be Earned</strong>
       <p>A question about twelve months, the things we postpone and the permission to enjoy life now.</p>
-    </a>
-    <a class="recent-note-card" href="./ideas-and-observations/i-dont-even-care">
-      <span>Ideas &amp; Observations</span>
-      <strong>I Don’t Even Care</strong>
-      <p>A three-year-old, a lost cheat code and a reminder that people are not buttons.</p>
     </a>
   </div>
 </section>
