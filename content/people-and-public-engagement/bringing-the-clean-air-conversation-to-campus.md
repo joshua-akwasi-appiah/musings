@@ -10,6 +10,8 @@ Why not take the air-quality sensor along? 🌍📡
 
 I was not going to a conference. I had not planned an engagement session. I was simply heading to school, and on impulse, I decided to carry one of OpenSeneca’s mobile air-monitoring devices with me.
 
+![A hand holding a mobile air-pollution monitoring device](./images/campus-sensor.jpeg)
+
 Then my colleagues saw it.
 
 They were curious. They started asking questions. And before I knew it, we had a conversation going about air pollution, how air quality is monitored and what each of us can do to help ensure cleaner air.

@@ -12,6 +12,10 @@ Our plan was straightforward: check on the air-quality sensors installed on thei
 
 But the students were curious. And their questions turned what began as a routine maintenance visit into an impromptu engagement session. 🌍📡
 
+![Joshua and students beside an air-quality monitoring installation at West Africa Senior High School](./images/wass.jpeg)
+
+![Joshua and students beside an air-quality monitoring installation at Methodist Girls High School](./images/meghis.jpeg)
+
 We talked about how the sensors collect air-quality data, the patterns we monitor and, perhaps most importantly, what can be done to reduce air pollution.
 
 I found myself thinking about how easily conversations about air quality can become conversations about numbers.

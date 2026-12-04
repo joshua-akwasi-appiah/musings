@@ -20,6 +20,10 @@ That is part of what took me to church with an air-quality monitoring device. ðŸ
 
 As part of my work with Clean Air One Atmosphere, I had an opportunity to speak with members of my church community about air pollution and introduce them to one of OpenSenecaâ€™s mobile air-monitoring devices.
 
+![Joshua speaking with members of his church community](./images/church-presentation.jpeg)
+
+![Joshua holding air-quality monitoring devices](./images/church-sensors.jpeg)
+
 It was a chance to bring something that can seem technical into a familiar space, where people could see the device and begin to connect the idea of air-quality monitoring to their own lives.
 
 Because air pollution is not only something that happens in reports and research papers. It is part of the environment we move through every day. And understanding it should not be reserved for people with scientific training.
