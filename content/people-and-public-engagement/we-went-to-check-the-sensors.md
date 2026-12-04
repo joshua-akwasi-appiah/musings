@@ -4,8 +4,6 @@ description: A visit to two Ghanaian schools becomes a conversation about air-qu
 date: 2025-07-08
 ---
 
-*Adapted from a LinkedIn post originally published on 8 July 2025.*
-
 Sometimes, the most meaningful conversations are the ones you did not plan to have.
 
 Yesterday, I joined Victor Dzidefo Ablo, Lead for Clean Air One Atmosphere, on a visit to West Africa Senior High School and Methodist Girls High School.
@@ -41,3 +39,5 @@ I left the visit grateful for the dialogue and for the reminder that public enga
 Sometimes, it begins with a student noticing a device on their campus and wondering what it does.
 
 And sometimes, the best thing we can do is to pause, exhale and have the conversation.
+
+*Originally shared on LinkedIn in July 2025; expanded for Musings.*
