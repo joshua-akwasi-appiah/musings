@@ -4,7 +4,7 @@ description: A reflection on friendship, projects and the attention the things w
 date: 2026-12-05
 ---
 
-![A potted plant with a dry leaf and a fresh green shoot](./images/the-things-we-leave-unattended.png)
+<img src="./images/the-things-we-leave-unattended.png" alt="A potted plant with a dry leaf and a fresh green shoot" style="display: block; width: 100%; max-width: 480px; margin: 0 auto;">
 
 Have you ever heard from someone and suddenly realised that you may have forgotten they existed?
 
@@ -12,7 +12,7 @@ Hold on, hold on. I know you are a good person, so that probably has never happe
 
 A friend reacted to something I shared on my WhatsApp status today, and that made me pause. Had I forgotten she existed?
 
-Umm, I plead the fifth. 😂
+Umm, I plead the fifth. 🤭
 
 But do you know what the curious thing is? There was a time when this friend and I were in touch every single day. Every single day. At the time, I probably would never have thought that we could go this long without hearing from each other.
 
@@ -46,7 +46,7 @@ And then there are the people we care about. Sometimes staying connected may mea
 
 I do not think the answer is to panic every time we go a few days without checking on someone, or to treat every part of life like an emergency.
 
-I think the reminder is simpler than that: if something matters to me, it deserves some attention.
+I think the reminder is simpler than that: **if something matters to me, it deserves some attention.**
 
 Maybe that means setting a reminder to call or check in on someone. Maybe it means returning to a project I have neglected, even if all I can do today is take one small step. Maybe it means making time to practise a skill, reviewing a plan that no longer fits, or asking myself whether a belief I have held for years still makes sense to me.
 
