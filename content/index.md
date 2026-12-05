@@ -27,6 +27,11 @@ comments: false
 
   <div class="recent-notes-list">
     <!-- Publishing checklist: add each new public note here first, keeping the newest note at the top. -->
+    <a class="recent-note-card" href="./ideas-and-observations/the-things-we-leave-unattended">
+      <span>Ideas &amp; Observations</span>
+      <strong>The Things We Leave Unattended</strong>
+      <p>A reflection on the attention our friendships, projects and other things we care about need.</p>
+    </a>
     <a class="recent-note-card" href="./ideas-and-observations/i-might-stop-again-the-pike-syndrome">
       <span>Ideas &amp; Observations</span>
       <strong>I Might Stop Again. So What? The Pike Syndrome</strong>
