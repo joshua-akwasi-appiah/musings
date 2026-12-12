@@ -27,6 +27,11 @@ comments: false
 
   <div class="recent-notes-list">
     <!-- Publishing checklist: add each new public note here first, keeping the newest note at the top. -->
+    <a class="recent-note-card" href="./ideas-and-observations/when-things-go-right-the-preparedness-paradox">
+      <span>Ideas &amp; Observations</span>
+      <strong>When Things Go Right: The Preparedness Paradox</strong>
+      <p>A reflection on noticing and appreciating the effort behind the things that go right.</p>
+    </a>
     <a class="recent-note-card" href="./ideas-and-observations/the-things-we-leave-unattended">
       <span>Ideas &amp; Observations</span>
       <strong>The Things We Leave Unattended</strong>
