@@ -26,7 +26,7 @@ comments: false
   </div>
 
   <div class="recent-notes-list">
-    <!-- Publishing checklist: add each new public note here first, keeping the newest note at the top. -->
+    <!-- Publishing checklist: add each new public note first and keep only the two newest notes. -->
     <a class="recent-note-card" href="./learning/before-you-give-that-advice">
       <span>Learning</span>
       <strong>Before You Give That Advice</strong>
@@ -36,21 +36,6 @@ comments: false
       <span>Ideas &amp; Observations</span>
       <strong>When Things Go Right: The Preparedness Paradox</strong>
       <p>A reflection on noticing and appreciating the effort behind the things that go right.</p>
-    </a>
-    <a class="recent-note-card" href="./ideas-and-observations/the-things-we-leave-unattended">
-      <span>Ideas &amp; Observations</span>
-      <strong>The Things We Leave Unattended</strong>
-      <p>A reflection on the attention our friendships, projects and other things we care about need.</p>
-    </a>
-    <a class="recent-note-card" href="./ideas-and-observations/i-might-stop-again-the-pike-syndrome">
-      <span>Ideas &amp; Observations</span>
-      <strong>I Might Stop Again. So What? The Pike Syndrome</strong>
-      <p>A reflection on past setbacks, invisible barriers and finding the courage to start again.</p>
-    </a>
-    <a class="recent-note-card" href="./ideas-and-observations/fun-had-to-be-earned">
-      <span>Ideas &amp; Observations</span>
-      <strong>Fun Had to Be Earned</strong>
-      <p>A question about twelve months, the things we postpone and the permission to enjoy life now.</p>
     </a>
   </div>
 </section>
