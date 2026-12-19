@@ -27,6 +27,11 @@ comments: false
 
   <div class="recent-notes-list">
     <!-- Publishing checklist: add each new public note here first, keeping the newest note at the top. -->
+    <a class="recent-note-card" href="./learning/before-you-give-that-advice">
+      <span>Learning</span>
+      <strong>Before You Give That Advice</strong>
+      <p>What unsolicited advice teaches us about listening, context and offering help.</p>
+    </a>
     <a class="recent-note-card" href="./ideas-and-observations/when-things-go-right-the-preparedness-paradox">
       <span>Ideas &amp; Observations</span>
       <strong>When Things Go Right: The Preparedness Paradox</strong>
