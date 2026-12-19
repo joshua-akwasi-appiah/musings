@@ -40,7 +40,7 @@ I am not saying our suggestion could not be helpful. It could be.
 
 But we might need to understand a little more before we can know that.
 
-[Research on unsolicited advice in the workplace](https://discovery.ucl.ac.uk/id/eprint/10117618/1/How%20Employees%20React%20to%20Unsolicited%20Advice%20-%20UCL%20Discovery.pdf) offers an interesting perspective. Across a series of studies, researchers found that employees generally viewed advice they had not asked for as **less useful**, and it was associated with less learning than advice they had requested.
+Research on unsolicited advice in the workplace offers an interesting perspective. Across a series of studies, researchers found that employees generally viewed advice they had not asked for as **less useful**, and it was associated with less learning than advice they had requested.
 
 The researchers also found that unsolicited advice could lead recipients to question the adviser’s motives. Even where the person offering it intended to help, the advice could be interpreted differently by the person receiving it.
 

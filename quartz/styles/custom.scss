@@ -63,7 +63,7 @@ a.internal {
     "grid-center"
     "grid-footer";
   box-sizing: border-box;
-  padding-inline: clamp(1.25rem, 5vw, 2rem);
+  padding-inline: clamp(1rem, 4vw, 1.5rem);
 }
 
 :root[reader-mode="on"] .sidebar.right {
@@ -108,9 +108,9 @@ a.internal {
 }
 
 :root[reader-mode="on"] .center {
-  width: min(100%, 44rem);
+  width: min(100%, 54rem);
   min-width: 0;
-  max-width: 44rem;
+  max-width: 54rem;
   justify-self: center;
   transition: width 220ms ease;
 }
