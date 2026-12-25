@@ -82,7 +82,7 @@ I am grateful that I returned to writing. I started Musings, and for about two m
 
 I look forward to writing more and more in the coming year.
 
-<div class="eventful-year-gallery">
+<div class="eventful-year-gallery" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; width: 100%; max-width: 400px; margin: 2rem auto;">
 <img src="./images/eventful-year-graduation.jpeg" alt="Joshua celebrating his graduation with loved ones">
 <img src="./images/eventful-year-day.jpeg" alt="Joshua seated at a table">
 <img src="./images/eventful-year-gathering.jpeg" alt="Joshua smiling with a group at a gathering">

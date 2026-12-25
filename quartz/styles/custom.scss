@@ -714,29 +714,25 @@ blockquote {
   }
 }
 
-.eventful-year-gallery {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 10px;
-  max-width: 620px;
+article .eventful-year-gallery {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 8px;
+  width: 100%;
+  max-width: 400px;
   margin: 2rem auto;
 }
 
-.eventful-year-gallery img {
+article .eventful-year-gallery img {
   display: block;
   width: 100%;
-  height: 240px;
+  height: auto;
+  aspect-ratio: 4 / 3;
   margin: 0;
   object-fit: cover;
   border-radius: 5px;
 }
 
-.eventful-year-gallery img:nth-child(2) {
+article .eventful-year-gallery img:nth-child(2) {
   object-position: center top;
-}
-
-@media (max-width: 500px) {
-  .eventful-year-gallery img {
-    height: 160px;
-  }
 }
