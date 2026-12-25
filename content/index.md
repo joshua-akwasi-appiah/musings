@@ -27,15 +27,15 @@ comments: false
 
   <div class="recent-notes-list">
     <!-- Publishing checklist: add each new public note first and keep only the two newest notes. -->
+    <a class="recent-note-card" href="./ideas-and-observations/an-eventful-year">
+      <span>Ideas &amp; Observations</span>
+      <strong>An Eventful Year</strong>
+      <p>A look back at a year of challenges, gratitude, books, music and returning to writing.</p>
+    </a>
     <a class="recent-note-card" href="./learning/before-you-give-that-advice">
       <span>Learning</span>
       <strong>Before You Give That Advice</strong>
       <p>What unsolicited advice teaches us about listening, context and offering help.</p>
-    </a>
-    <a class="recent-note-card" href="./ideas-and-observations/when-things-go-right-the-preparedness-paradox">
-      <span>Ideas &amp; Observations</span>
-      <strong>When Things Go Right: The Preparedness Paradox</strong>
-      <p>A reflection on noticing and appreciating the effort behind the things that go right.</p>
     </a>
   </div>
 </section>
